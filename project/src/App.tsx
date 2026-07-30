@@ -30,6 +30,7 @@ import {
   ExternalLink,
   Phone,
   MapPin,
+  Car,
 } from 'lucide-react';
 
 const CV_PATH = '/documents/Zizipo_Mabongo_CV_2026.docx';
@@ -179,11 +180,11 @@ const CERTIFICATIONS: Certification[] = [
 
 const EXPERIENCES = [
   {
-    title: 'Artificial Intelligence & Programming Intern',
+    title: 'Full Stack Software Developer Intern',
     company: 'CAPACITI',
     period: 'April 2026 – Present',
     description:
-      'Building hands-on experience in Python, Machine Learning, AI-assisted problem solving, and software development while collaborating with mentors and peers on practical AI applications.',
+      'Participated in an intensive software development programme focused on modern web technologies, full-stack application development, software engineering principles, cloud computing, and collaborative project delivery. Developed practical experience by designing and building responsive web applications, integrating RESTful APIs, working with databases, and applying industry best practices throughout the software development lifecycle.',
     current: true,
   },
   {
@@ -251,16 +252,62 @@ const PROJECTS = [
     index: '03',
     url: 'https://fashion-presence-afr-xe7l.bolt.host',
   },
+    {
+  title: 'Ride Booking Application',
+  description:
+    'A full-stack ride booking application that enables users to book rides by selecting pickup and destination locations through an interactive map. The platform calculates routes and fares, stores bookings in MongoDB Atlas, and communicates with a Node.js and Express backend using REST APIs. This project demonstrates full-stack software development, database integration, interactive mapping, and responsive web application design.',
+  features: [
+    'Node.js',
+    'Express.js',
+    'MongoDB Atlas',
+    'Mongoose',
+    'Leaflet.js',
+    'OpenStreetMap',
+    'REST APIs',
+    'Responsive Design',
+  ],
+  role: 'Full Stack Software Developer',
+  icon: Car,
+  index: '04',
+  url: 'https://nextwork.ai/proud_vermilion_festive_sheep/docs/029596a0-6015-43e0-84ee-660c5061ac56',
+},
 ];
 
-const INTERESTS = [
-  { name: 'Artificial Intelligence', icon: Brain },
+const TECHNICAL_SKILLS = [
+      { name: 'Artificial Intelligence', icon: Brain },
   { name: 'Machine Learning', icon: Cpu },
   { name: 'Generative AI', icon: Sparkles },
   { name: 'Prompt Engineering', icon: MessageSquare },
+
+  { name: 'Python', icon: Cpu },
+  { name: 'JavaScript (ES6)', icon: Cpu },
+  { name: 'HTML5', icon: Cpu },
+  { name: 'CSS3', icon: Cpu },
+  { name: 'SQL', icon: BarChart3 },
+
+  { name: 'Node.js', icon: Workflow },
+  { name: 'Express.js', icon: Workflow },
+  { name: 'MongoDB', icon: BarChart3 },
+  { name: 'REST APIs', icon: Workflow },
+
+  { name: 'Cloud Computing', icon: Sparkles },
+  { name: 'Cloud Security', icon: Shield },
+  { name: 'Networking', icon: Shield },
+  { name: 'Cybersecurity', icon: Shield },
+
+  { name: 'Software Architecture', icon: Brain },
+  { name: 'Software Design', icon: Brain },
+  { name: 'Object-Oriented Programming', icon: Brain },
+  { name: 'Data Structures', icon: Brain },
+  { name: 'Git', icon: Workflow },
+  { name: 'GitHub', icon: Workflow },
+  { name: 'Agile Methodology', icon: Workflow },
+  { name: 'SDLC', icon: Workflow },
+  { name: 'System Testing', icon: Shield },
+  { name: 'Technical Documentation', icon: MessageSquare },
+
   { name: 'Business Automation', icon: Workflow },
   { name: 'Data Analytics', icon: BarChart3 },
-  { name: 'Cybersecurity', icon: Shield },
 ];
 
 function useScrollAnimation() {
@@ -590,13 +637,13 @@ function Hero() {
         {/* Italic tagline */}
         <AnimateIn direction="up" delay={600}>
           <p className="font-serif font-light text-2xl md:text-3xl text-taupe-700 italic mb-4 max-w-2xl">
-            Engineering Intelligent Solutions for Tomorrow's Businesses
+            Building innovative software that transforms ideas into meaningful digital experiences.
           </p>
         </AnimateIn>
 
         <AnimateIn direction="up" delay={700}>
           <p className="font-sans text-sm text-taupe-500 leading-relaxed max-w-md mb-10">
-            A versatile IT intern with hands-on experience across full-stack development, AI engineering, cybersecurity, and business applications — driven by a passion for intelligent automation and turning ideas into working solutions.
+            I am a passionate Full Stack Software Developer who enjoys designing and building modern web applications from concept to deployment. With experience in frontend and backend development, database management, cloud technologies, and software engineering principles, I create secure, scalable, and user-focused digital solutions. I continuously expand my skills through real-world projects while striving to deliver software that makes a meaningful impact.
           </p>
         </AnimateIn>
 
@@ -704,17 +751,17 @@ function About() {
             <AnimateIn direction="up" delay={200}>
               <blockquote className="border-l-2 border-gold-500 pl-6 mb-10">
                 <p className="font-serif italic text-lg text-taupe-700 leading-relaxed mb-3">
-                  "Being deeply learned and skilled, being well trained and well spoken. That is Goodluck!"
+                  ""The beautiful thing about learning is that no one can take it away from you.""
                 </p>
                 <cite className="text-xs tracking-widest uppercase text-taupe-400 font-sans not-italic">
-                  — Gautama Buddha
+                  — — B.B. King
                 </cite>
               </blockquote>
             </AnimateIn>
 
             <AnimateIn direction="up" delay={300}>
               <div className="flex flex-wrap gap-2">
-                {INTERESTS.map((interest) => (
+                {TECHNICAL_SKILLS.map((interest) => (
                   <span
                     key={interest.name}
                     className="flex items-center gap-1.5 text-xs font-sans tracking-wide uppercase text-taupe-600 border border-cream-300 px-3 py-2 hover:border-gold-400 hover:text-ink-900 transition-colors"
@@ -754,8 +801,7 @@ function About() {
                     <span className="text-xs tracking-widest uppercase font-sans font-medium text-taupe-500">Vision</span>
                   </div>
                   <p className="font-sans text-sm text-taupe-600 leading-relaxed">
-                    To become a leading AI Engineer building intelligent systems that transform
-                    businesses through responsible AI.
+                    To design, develop, and deliver high-quality software solutions using modern technologies and industry best practices. I am committed to writing clean, maintainable code, continuously expanding my technical expertise, and building applications that provide meaningful value to users and organizations.
                   </p>
                 </div>
               </AnimateIn>
@@ -766,8 +812,7 @@ function About() {
                     <span className="text-xs tracking-widest uppercase font-sans font-medium text-taupe-500">Mission</span>
                   </div>
                   <p className="font-sans text-sm text-taupe-600 leading-relaxed">
-                    To combine technical expertise, creativity, and innovation to develop AI-powered
-                    solutions that create measurable business value.
+                    To become a leading Full Stack Software Developer, creating innovative, scalable, and user-focused software solutions that solve real-world challenges and drive digital transformation across industries.
                   </p>
                 </div>
               </AnimateIn>
@@ -1171,7 +1216,7 @@ function Contact() {
                   <p className="text-sm font-sans text-ink-800 group-hover:text-gold-700 transition-colors">misszmabongo@gmail.com</p>
                 </div>
               </a>
-              <a href="https://github.com/Zizi-output" target="_blank" rel="noopener noreferrer" className="flex items-center gap-5 group">
+              <a href="https://github.com/ZizipoMabongo" target="_blank" rel="noopener noreferrer" className="flex items-center gap-5 group">
                 <div className="w-10 h-10 border border-cream-300 group-hover:border-gold-600 flex items-center justify-center transition-colors flex-shrink-0">
                   <Github size={15} className="text-gold-600" />
                 </div>
@@ -1180,7 +1225,7 @@ function Contact() {
                   <p className="text-sm font-sans text-ink-800 group-hover:text-gold-700 transition-colors">Zizi-output</p>
                 </div>
               </a>
-              <a href="https://www.linkedin.com/in/zizipo-mabongo-763544167" target="_blank" rel="noopener noreferrer" className="flex items-center gap-5 group">
+              <a href="https://www.linkedin.com/in/zizipo-mabongo" target="_blank" rel="noopener noreferrer" className="flex items-center gap-5 group">
                 <div className="w-10 h-10 border border-cream-300 group-hover:border-gold-600 flex items-center justify-center transition-colors flex-shrink-0">
                   <Linkedin size={15} className="text-gold-600" />
                 </div>
