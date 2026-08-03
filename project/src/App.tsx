@@ -33,7 +33,7 @@ import {
   Car,
 } from 'lucide-react';
 
-const CV_PATH = '/documents/Zizipo_Mabongo_CV_2026.docx';
+const CV_PATH = '/documents/Zizipo_Mabongo_CV_2026.pdf';
 
 const NAV_LINKS = [
   { name: 'Home', href: '#' },
@@ -498,7 +498,7 @@ function Navigation() {
             {resumeOpen && (
               <div className="absolute right-0 top-full mt-3 w-44 bg-cream-50 border border-cream-300 shadow-[0_4px_20px_rgba(140,110,60,0.12)] py-1 z-50">
                 <a
-                  href={CV_PATH}
+                  href="/documents/Zizipo_Mabongo_CV_2026.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setResumeOpen(false)}
@@ -508,7 +508,7 @@ function Navigation() {
                   View CV
                 </a>
                 <a
-                  href={CV_PATH}
+                  href="/documents/Zizipo_Mabongo_CV_2026.pdf"
                   download
                   onClick={() => setResumeOpen(false)}
                   className="flex items-center gap-2.5 px-4 py-2.5 text-xs font-sans font-medium tracking-[0.15em] uppercase text-taupe-700 hover:bg-cream-100 hover:text-ink-900 transition-colors"
@@ -529,7 +529,7 @@ function Navigation() {
             </a>
             <div className="flex items-center gap-3">
               <a
-                href={CV_PATH}
+                href="/documents/Zizipo_Mabongo_CV_2026.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-xs font-sans font-medium tracking-[0.15em] uppercase text-gold-700 hover:text-gold-900 transition-colors"
@@ -538,7 +538,7 @@ function Navigation() {
               </a>
               <span className="text-cream-400 text-xs">|</span>
               <a
-                href={CV_PATH}
+                href="/documents/Zizipo_Mabongo_CV_2026.pdf"
                 download
                 className="text-xs font-sans font-medium tracking-[0.15em] uppercase text-gold-700 border-b border-gold-500 pb-px hover:text-gold-900 transition-colors"
               >
@@ -1245,7 +1245,7 @@ function Contact() {
                     <p className="text-xs text-taupe-500 font-sans mt-0.5">Full resume — 2026</p>
                   </div>
                   <a
-                    href={CV_PATH}
+                    href="/documents/Zizipo_Mabongo_CV_2026.pdf"
                     download
                     className="flex items-center gap-1.5 text-xs font-sans tracking-widest uppercase text-gold-600 hover:text-gold-800 transition-colors"
                   >
@@ -1316,7 +1316,7 @@ function Footer() {
             </p>
           </div>
           <div className="flex items-center gap-6">
-            <a href={CV_PATH} download className="flex items-center gap-1.5 text-xs tracking-widest uppercase font-sans text-taupe-600 hover:text-gold-700 transition-colors">
+            <a href="/documents/Zizipo_Mabongo_CV_2026.pdf" download className="flex items-center gap-1.5 text-xs tracking-widest uppercase font-sans text-taupe-600 hover:text-gold-700 transition-colors">
               <FileText size={13} />
               CV
             </a>

@@ -1,0 +1,9 @@
+# Query: Zizipo_Mabongo_CV_2026
+# ContextLines: 1
+
+1 result - 1 file
+
+project\src\App.tsx:
+  35  
+  36: const CV_PATH = '/documents/Zizipo_Mabongo_CV_2026.pdf';
+  37  
