@@ -27,13 +27,10 @@ import {
   Filter,
   ArrowRight,
   ChevronDown,
-  ExternalLink,
   Phone,
   MapPin,
   Car,
 } from 'lucide-react';
-
-const CV_PATH = '/documents/Zizipo_Mabongo_CV_2026.pdf';
 
 const NAV_LINKS = [
   { name: 'Home', href: '#' },
@@ -225,52 +222,143 @@ const PROJECTS = [
   {
     title: 'AuraSeas',
     description:
-      'AI-powered Business Operations Assistant designed to streamline enterprise workflows through intelligent automation, request classification, and real-time insights.',
-    features: ['Request classification', 'Automated responses', 'Business analytics', 'Insights dashboards', 'Compliance assessment', 'Workflow automation'],
+      'An AI-powered business operations platform designed to streamline enterprise workflows through intelligent request classification, automated responses, analytics, compliance assessment, and workflow automation.',
+    features: [
+      'Python',
+      'AI & Machine Learning',
+      'Request Classification',
+      'Business Analytics',
+      'Compliance',
+      'Workflow Automation',
+    ],
     role: 'AI Team Contributor',
     icon: Brain,
     index: '01',
     url: 'https://aurasupport1.lovable.app',
   },
   {
+    title: 'Wanderly',
+    description:
+      'A full-stack travel discovery and trip-planning platform that allows users to discover destinations, search and filter locations, save favourites, securely authenticate, and create and manage personalised trips.',
+    features: [
+      'React',
+      'TypeScript',
+      'Node.js',
+      'Express.js',
+      'MongoDB',
+      'JWT Authentication',
+      'REST APIs',
+    ],
+    role: 'Full Stack Software Developer',
+    icon: MapPin,
+    index: '02',
+    url: 'https://wanderly-client.onrender.com/',
+  },
+  {
     title: 'Siyanceda Attorneys',
     description:
-      'Siyanceda Attorneys Justice Flow is a full-stack legal case management system built for a South African law firm. The platform enables attorneys to manage client profiles, track case progress through customised legal statuses, upload and monitor documents, and collaborate through role-specific dashboards. A public-facing company website is integrated with a secure internal management system, featuring role-based access for receptionists, attorneys, and senior partners.',
-    features: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Role-Based Authentication'],
+      'A full-stack legal case management system built for a South African law firm. The platform enables attorneys to manage client profiles, track case progress, manage documents, and collaborate through role-specific dashboards and secure authentication.',
+    features: [
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'Supabase',
+      'PostgreSQL',
+      'Role-Based Authentication',
+    ],
     role: 'Full Stack Developer',
     icon: Building2,
-    index: '02',
+    index: '03',
     url: 'https://siyanceda-justice-flow.lovable.app',
   },
   {
     title: 'Fashion Presence Africa Marketplace',
     description:
-      'Fashion Presence Africa Marketplace is a digital platform designed to connect South African fashion designers with businesses seeking original fashion concepts and design rights. The platform enables designers to showcase their portfolios, upload and manage designs, and monetize their creativity through licensing or exclusive rights sales. Companies can browse a curated marketplace, discover emerging talent, purchase design rights, and manage their acquisitions through a dedicated dashboard. The system streamlines the commercialisation of fashion intellectual property while promoting African creativity and innovation.',
-    features: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Stripe/PayFast Integration', 'Role-Based Authentication'],
+      'A digital marketplace connecting South African fashion designers with businesses seeking original fashion concepts and design rights. The platform supports designer portfolios, design management, licensing, purchasing, and dedicated user dashboards.',
+    features: [
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'Supabase',
+      'PostgreSQL',
+      'Stripe / PayFast',
+      'Authentication',
+    ],
     role: 'Web Developer',
-    icon: ExternalLink,
-    index: '03',
+    icon: Sparkles,
+    index: '04',
     url: 'https://fashion-presence-afr-xe7l.bolt.host',
   },
-    {
-  title: 'Ride Booking Application',
-  description:
-    'A full-stack ride booking application that enables users to book rides by selecting pickup and destination locations through an interactive map. The platform calculates routes and fares, stores bookings in MongoDB Atlas, and communicates with a Node.js and Express backend using REST APIs. This project demonstrates full-stack software development, database integration, interactive mapping, and responsive web application design.',
-  features: [
-    'Node.js',
-    'Express.js',
-    'MongoDB Atlas',
-    'Mongoose',
-    'Leaflet.js',
-    'OpenStreetMap',
-    'REST APIs',
-    'Responsive Design',
-  ],
-  role: 'Full Stack Software Developer',
-  icon: Car,
-  index: '04',
-  url: 'https://nextwork.ai/proud_vermilion_festive_sheep/docs/029596a0-6015-43e0-84ee-660c5061ac56',
-},
+  {
+    title: 'RideConnect',
+    description:
+      'A full-stack ride booking application that enables users to select pickup and destination locations through an interactive map, calculate routes and fares, and manage ride bookings through a Node.js and Express backend connected to MongoDB.',
+    features: [
+      'Node.js',
+      'Express.js',
+      'MongoDB Atlas',
+      'Mongoose',
+      'Leaflet.js',
+      'OpenStreetMap',
+      'REST APIs',
+      'Responsive Design',
+    ],
+    role: 'Full Stack Software Developer',
+    icon: Car,
+    index: '05',
+    url: 'https://ride-booking-app-h4d0.onrender.com/',
+  },
+  {
+    title: 'AI Emotion Detector',
+    description:
+      'An AI-powered emotion detection application that analyses text using natural language processing and identifies emotions expressed by users. The project includes a Flask backend, error handling, testing, and integration with Watson NLP services.',
+    features: [
+      'Python',
+      'Flask',
+      'Watson NLP',
+      'Natural Language Processing',
+      'Unit Testing',
+      'Error Handling',
+    ],
+    role: 'AI & Python Developer',
+    icon: Brain,
+    index: '06',
+    url: 'https://github.com/ZizipoMabongo/oaqjp-final-project-emb-ai',
+  },
+  {
+    title: 'Express Book Reviews API',
+    description:
+      'A backend REST API for managing books and customer reviews. The application includes user registration and authentication, session management, review creation and updates, and protected API endpoints.',
+    features: [
+      'Node.js',
+      'Express.js',
+      'REST APIs',
+      'Authentication',
+      'Sessions',
+      'CRUD Operations',
+    ],
+    role: 'Backend Developer',
+    icon: Workflow,
+    index: '07',
+    url: 'https://github.com/ZizipoMabongo/expressBookReviews',
+  },
+  {
+    title: 'e-Plant Shopping',
+    description:
+      'A React-based e-commerce application demonstrating product browsing, category-based shopping, cart management, and global application state using Redux.',
+    features: [
+      'React',
+      'JavaScript',
+      'Redux',
+      'Vite',
+      'E-Commerce',
+      'State Management',
+    ],
+    role: 'Frontend Developer',
+    icon: BarChart3,
+    index: '08',
+    url: 'https://github.com/ZizipoMabongo/e-plantShopping',
+  },
 ];
 
 const TECHNICAL_SKILLS = [
@@ -884,7 +972,7 @@ function Experience() {
 }
 
 function Projects() {
-  const cardCls = 'bg-cream-50 p-10 group hover:bg-white transition-colors h-full flex flex-col';
+  const cardCls = 'bg-cream-50 p-10 group hover:bg-white transition-colors h-full flex flex-col cursor-pointer';
 
   return (
     <section id="projects" className="bg-gold-100 py-28 md:py-40">
@@ -901,7 +989,7 @@ function Projects() {
 
         <AnimateIn direction="up" delay={100} className="mb-16">
           <h2 className="font-serif font-light text-4xl md:text-5xl lg:text-6xl text-ink-900 leading-tight max-w-xl">
-            AI-powered solutions that create real impact.
+            Software solutions that solve real-world problems.
           </h2>
         </AnimateIn>
 
@@ -931,6 +1019,10 @@ function Projects() {
                         {f}
                       </span>
                     ))}
+                  </div>
+                  <div className="mt-6 flex items-center gap-2 text-xs tracking-widest uppercase font-sans text-gold-600 group-hover:text-gold-800 transition-colors">
+                    <span>View Project</span>
+                    <ArrowRight size={13} className="group-hover:translate-x-1 transition-transform" />
                   </div>
                 </a>
               ) : (
